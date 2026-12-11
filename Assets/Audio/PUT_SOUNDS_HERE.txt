@@ -1,0 +1,9 @@
+Put your sound files in this folder, then drag them onto the slots of the GameAudio component
+(select the "LevelSystem" object in the midterm scene -> Inspector -> Game Audio).
+
+  Engine Loop   - a short engine sound that loops smoothly (pitch goes up with speed)
+  Crash Sound   - played on every crash
+  Win Sound     - played when you park (keep it under ~2.5 seconds)
+  Lose Sound    - played when you fail (too many crashes, hit a pedestrian, time up)
+
+Every slot is optional. An empty slot just means no sound.
